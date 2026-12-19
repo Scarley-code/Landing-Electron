@@ -1,0 +1,109 @@
+body {
+    font-family: monospace;
+    color: white;
+    background-color: black;
+}
+
+header {
+    display: flex;
+    justify-content: center;
+    border-bottom: 1px solid;
+}
+
+.Contenido {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    padding-bottom: 25vh;
+    background: none;
+}
+
+.Contenido::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-image: url(https://preview.redd.it/custom-game-covers-v0-2jaqvqybbbed1.jpg?width=1318&format=pjpg&auto=webp&s=a51e2c5d63f7d8fcbdb9b0d01b545cbc8699896d);
+    background-size: cover;
+    background-position: center;
+    filter: blur(8px);
+    transform: scale(1.05);
+    z-index: -1;
+}
+
+.Subtitulo {
+    display: flex;
+    justify-content: center;
+}
+
+.Destacados {
+    display: flex;
+    justify-content: center;
+}
+
+.Juego {
+    display: flex;
+    justify-content: center;
+    width: 25%;
+}
+
+#cod {
+    width: 90%;
+}
+
+.Formulario {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: black;
+    margin-top: 5vh;
+    margin-bottom: 5vh;
+}
+
+.Campos {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#mail{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: min(80vw, 360px);
+}
+#passwd{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: min(80vw, 360px);
+}
+#submit {
+    margin-top: 2vh;
+    width: 100%;
+}
+
+footer {
+    display: flex;
+    justify-content: center;
+    border-top: 1px solid;
+}
+
+@media (max-width: 480px) {
+    .Juego {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        width: 0%;
+    }
+}
+#cambiar {
+    margin-top: 15px;
+}
+
+#error {
+    color: salmon;
+}
+
+a {
+    color: lightblue;
+}

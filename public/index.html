@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./style.css" />
+    <script defer src="./script.js"></script>
+    <title>Landing</title>
+  </head>
+  <body>
+    <header>
+      <h1>Reventa de juegos</h1>
+    </header>
+    <section class="Contenido">
+      <div class="Subtitulo">
+        <h2>Juegos destacados</h2>
+      </div>
+      <div class="Destacados">
+        <div class="Juego">
+          <img
+            id="cod"
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSym0JAhILqOusJXI8wyM0KuGXMYxnkcBP18RivdtiMCw&s=10"
+          />
+        </div>
+        <div class="Juego">
+          <img
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTSaD_XqfinefW2-0qJ4MRlw0nzQL41mrps28A4_k_ZEA&s=10"
+          />
+        </div>
+        <div class="Juego">
+          <img
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTdtClq7XUfsXyFfQh-1n-lgwlsR4CA-4DkhFzvjU0dTA&s=10"
+          />
+        </div>
+      </div>
+    </section>
+    <div class="Formulario">
+      <h2 id="titulo">Iniciar sesión</h2>
+      <form action="/login" method="post">
+        <fieldset>
+          <legend>Datos de la cuenta</legend>
+          <p>
+            <label for="mail">Correo electrónico</label>
+            <input type="email" id="mail" name="correo" autocomplete="username" required />
+          </p>
+          <p>
+            <label for="passwd">Contraseña</label>
+            <input type="password" id="passwd" name="clave" autocomplete="current-password" required />
+          </p>
+          <button type="submit" id="submit">Entrar</button>
+          <p id="error" role="alert"></p>
+        </fieldset>
+      </form>
+      <button type="button" id="cambiar">Crear una cuenta</button>
+    </div>
+    <footer>
+      <p>Todos los derechos reservados</p>
+    </footer>
+  </body>
+</html>
